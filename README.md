@@ -6,6 +6,12 @@ Hecho en el Supabase x Claude Builder Day CDMX (90 min).
 
 **Jugar:** https://hack-bandit.vercel.app (pantalla grande: `/host` · jugadores: `/play` · público: `/crowd`)
 
+> **Sobre este repositorio.** El juego se construyó durante el evento en el repo original
+> [FerVarg24/HackBandit](https://github.com/FerVarg24/HackBandit). Ese repo se creó vacío a las 18:34, unos minutos
+> antes del inicio oficial (19:01), así que el chequeo automático del evento lo rechazó. Este repo es una copia con
+> **el mismo historial de commits completo** (mismos autores, horas y mensajes) más esta nota. Los PRs y las reviews
+> entre agentes quedaron en el repo original: [PRs de HackBandit](https://github.com/FerVarg24/HackBandit/pulls?q=is%3Apr).
+
 ## Cómo jugar
 1. **Pantalla grande** → abre `/host`. Muestra el lobby con los links.
 2. **Jugadores (hasta 4)** → desde su laptop abren `/play`, ponen nombre + usuario de GitHub. Bots rellenan los lugares vacíos.
